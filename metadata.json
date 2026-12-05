@@ -1,0 +1,6 @@
+{
+  "name": "ReelVault",
+  "description": "Automatic camera-to-YouTube private video backup vault with Wi-Fi background uploads and dedicated playlist organization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

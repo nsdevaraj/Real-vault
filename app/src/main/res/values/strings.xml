@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">ReelVault</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_settings">Rules</string>
+    <string name="hero_tagline">Automatic Camera-to-YouTube Vault</string>
+    <string name="action_scan_sync">Scan &amp; Sync Now</string>
+    <string name="action_pause_queue">Pause Queue</string>
+    <string name="action_resume_queue">Resume Queue</string>
+    <string name="action_import_videos">Import Videos</string>
+    <string name="action_connect_youtube">Connect YouTube</string>
+    <string name="action_link_camera_folder">Link Camera Folder</string>
+    <string name="action_retry_failed">Retry Failed</string>
+    <string name="action_open_youtube">Open on YouTube</string>
+    <string name="action_open_playlist">Open Playlist</string>
+    <string name="default_backup_playlist_name">ReelVault Camera Backup</string>
+    <string name="notification_channel_uploads_name">YouTube Video Uploads</string>
+    <string name="notification_channel_uploads_desc">Live background progress while ReelVault archives camera videos to YouTube.</string>
+    <string name="cd_vault_hero_image">ReelVault studio camera and archive console</string>
+    <string name="cd_video_thumbnail">Camera video thumbnail</string>
+    <string name="cd_import_videos_fab">Import videos from device</string>
+    <string name="cd_close_sheet">Close video details</string>
+</resources>
